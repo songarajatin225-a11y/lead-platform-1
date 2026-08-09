@@ -1,0 +1,39 @@
+{
+  "name": "teal-leadconnect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TEAL LeadConnect — Exhibition Lead Management Platform for Titan Engineering & Automation Limited",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.4",
+    "@supabase/supabase-js": "^2.47.10",
+    "clsx": "^2.1.1",
+    "exceljs": "^4.4.0",
+    "idb": "^8.0.0",
+    "lucide-react": "^0.469.0",
+    "next": "15.5.23",
+    "qrcode": "^1.5.4",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "recharts": "^2.15.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.23",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

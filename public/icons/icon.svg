@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TEAL LeadConnect">
+  <!-- Non-maskable "any"-purpose PWA icon. Derived from public/brand/teal-mark.svg;
+       kept in sync manually since public/brand/ is outside this agent's write scope. -->
+  <rect width="64" height="64" rx="14" fill="#0B1220"/>
+  <g fill="none" stroke="#00C2B8" stroke-width="3.5" stroke-linecap="square">
+    <path d="M22 14 H12 V50 H22"/>
+    <path d="M42 14 H52 V50 H42"/>
+  </g>
+  <path d="M24 32 H40" stroke="#00C2B8" stroke-width="2" opacity="0.55"/>
+  <circle cx="32" cy="32" r="9" fill="none" stroke="#00C2B8" stroke-width="3.5"/>
+  <circle cx="32" cy="32" r="3" fill="#00C2B8"/>
+</svg>
